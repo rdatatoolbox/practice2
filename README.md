@@ -1,7 +1,7 @@
 # :mortar_board: Practice 2
 
 [![License:
-GPL-2](https://img.shields.io/badge/License-GPL%20v2-blue.svg)](https://choosealicense.com/licenses/gpl-2.0/)
+GPL-3](https://img.shields.io/badge/License-GPL%20v3-blue.svg)](https://choosealicense.com/licenses/gpl-3.0/)
 
 
 > [!IMPORTANT]  
